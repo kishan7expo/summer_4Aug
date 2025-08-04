@@ -19,6 +19,7 @@ h1,h2 {
 ul {
 	padding-left:20px;
 }
+
 h2.qualification-title{
 	color:27ae60;
 	padding bottom:5px;
@@ -30,4 +31,18 @@ ul.qualification-list li{
 <h2 class="qualification-title">Qualification</h2>
 <ul class="qualification-list">
 <li>Btech in CSE at Amity University</li>
+
+h2.hobbies-title{
+	color:#8e44ad;
+}
+
+ul.hobbies-list li{
+	font-style: italic;
+	color:#5e3370;
+}
+<h2 class="hobbies-title">hobbies</h2>
+<ul class="hobbies-list">
+<li>Reading books</li>
+<li>music</li>
+<li>football</li>
 </ul>
