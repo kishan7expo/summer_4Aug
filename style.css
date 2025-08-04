@@ -63,3 +63,19 @@ ul.skills-list li{
 <li>python</li>
 <li>git</li>
 </ul>
+
+h2.cultural_skills-list{
+	color:#e67e22;
+	padding-left:10px;
+}
+
+ul.cultural_skills-list li{
+	background-color:#fceae0;
+	pading:5px 10px;
+}
+
+<h2 class="cultural_skills-title">cultural_skills</h2>
+<ul class="cultural_skills-list">
+<li>PubicSpeaking</li>
+<li>PlayingMusicalInstruments</li>
+</ul>
