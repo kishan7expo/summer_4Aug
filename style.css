@@ -45,4 +45,21 @@ ul.hobbies-list li{
 <li>Reading books</li>
 <li>music</li>
 <li>football</li>
+
+h2.skills-title{
+	color:#e67e22;
+	padding-left:10px;
+}
+
+ul.skills-list li{
+	background-color:#fceae0;
+	padding:5px 10px;
+	display; inline-block;
+}
+
+<h2 class="skills-title">skills</h2>
+<ul class="skills-list">
+<li>HTML</li>
+<li>python</li>
+<li>git</li>
 </ul>
